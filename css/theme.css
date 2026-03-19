@@ -63,10 +63,10 @@ body {
   height: 100vh;
   padding-top: 8%;
   padding-bottom: 50%;
-  background: url(../img/a-note-of-sunrise.jpg);
+  background: url(../img/LeftTurn.jpg);
   background-size: cover;
   background-position: center;
-  color:wheat;
+  color:#82878B;
   position: relative;
   overflow:hidden;
 }
