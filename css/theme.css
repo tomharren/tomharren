@@ -18,11 +18,27 @@ body {
 	margin: 0 auto;
 }
 
-.center-all{
-	display: flex;
-	align-items: center; /* Centers items vertically */
-	justify-content: center; /* Centers items horizontally (optional) */
+.grid-container{
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  place-items: center;
+  gap: 20px;
+  max-width: 800px;    /* Limits the total width of the logos section */
+  margin: 0 auto;      /* Centers the 800px box on the screen */
+  width: 100%;         /* Ensures it still works on mobile */
+}
+
+.grid-container img {
+  max-width: 12em;
+}
+
+/* Stack images when window is narrower than 600px */
+@media screen and (max-width: 600px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* Switch to 1 column (stacks elements) */
+    justify-items: center;
   }
+}
 
 /*Color blocks*/
 .b-black {
@@ -118,32 +134,11 @@ body {
   border-radius: 2em;
 }
 
-p {
+p, li {
 	font-size: 1.5em;
-	line-spacing: 5em;
+	line-height: 1.4em;
 }
 
-/*Activites list formatting*/
-.bulletList{
-	font-size: 1.5em;
-	padding:.9em;
-}
-
-.bulletList li{
-  margin: .2em 0;
-}
-
-/*For tools section*/
-.tools .glyphicon{
-	font-size: 3em;
-}
-.pics img{
-	max-width: 12em;
-	height: auto;
-}
-#mysql{
-	transform: translateY(-9%);
-}
 
 /*For github guy at bottom*/
 #ghProfile{
